@@ -1,0 +1,24 @@
+# configs/kaggle_resnet.yaml
+data_dir: data_kaggle
+batch_size: 32
+num_workers: 2
+image_size: 224        
+
+max_epochs: 15
+learning_rate: 0.0001
+weight_decay: 0.0001
+
+model_name: resnet18   
+unfreeze_epoch: 5
+
+precision: 16
+accelerator: gpu
+devices: 1
+
+log_dir: outputs_kaggle_resnet   
+checkpoint_name: best_resnet
+seed: 42
+top_k: 5
+label_smoothing: 0.0
+mixup_alpha: null
+cutmix_alpha: null

@@ -1,0 +1,22 @@
+data_dir: data_stanford      # або data_oxford / data_kaggle
+batch_size: 32               # на GPU можна більше
+num_workers: 2               # в Colab багато не треба
+image_size: 300
+
+max_epochs: 15               # Stanford Dogs
+learning_rate: 0.0001
+weight_decay: 0.0001
+model_name: efficientnet_b3
+unfreeze_epoch: 5
+
+precision: 16                # mixed-precision на GPU
+accelerator: gpu
+devices: 1
+
+log_dir: outputs_stanford
+checkpoint_name: best
+seed: 42
+top_k: 5
+label_smoothing: 0.0
+mixup_alpha: null
+cutmix_alpha: null

@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Data and experiment artifacts
+data_kaggle/
+data_oxford/
+data_stanford/
+data/
+outputs/
+logs/
+checkpoints/
+wandb/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Моделі та експерименти
+outputs_kaggle/
+outputs_oxford/
+outputs_stanford/
+**/lightning_logs/
+*.ckpt
